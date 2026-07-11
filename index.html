@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Admin</title>
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<aside class="sidebar">
+
+    <div class="logo">
+        <i class="fa-solid fa-layer-group"></i>
+        <span>AdminPro</span>
+    </div>
+
+    <nav>
+
+        <a href="#" class="active">
+            <i class="fa-solid fa-chart-line"></i>
+            <span>Dashboard</span>
+        </a>
+
+        <a href="#">
+            <i class="fa-solid fa-users"></i>
+            <span>Users</span>
+        </a>
+
+        <a href="#">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <span>Orders</span>
+        </a>
+
+        <a href="#">
+            <i class="fa-solid fa-box"></i>
+            <span>Products</span>
+        </a>
+
+        <a href="#">
+            <i class="fa-solid fa-chart-pie"></i>
+            <span>Reports</span>
+        </a>
+
+        <a href="#">
+            <i class="fa-solid fa-gear"></i>
+            <span>Settings</span>
+        </a>
+
+    </nav>
+
+</aside>
+
+<div class="main">
+
+    <header class="top-bar">
+
+        <div class="left">
+
+            <button id="toggle">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <h2>Dashboard</h2>
+
+        </div>
+
+        <div class="profile">
+
+            <i class="fa-solid fa-bell"></i>
+
+            <img src="https://i.pravatar.cc/50" alt="">
+
+            <span>Admin</span>
+
+        </div>
+
+    </header>
+
+    <main class="content">
+
+        <section class="stats">
+
+            <div class="card">
+
+                <div>
+                    <h4>Revenue</h4>
+                    <h2>$45,230</h2>
+                </div>
+
+                <i class="fa-solid fa-dollar-sign"></i>
+
+            </div>
+
+            <div class="card">
+
+                <div>
+                    <h4>Users</h4>
+                    <h2>1,234</h2>
+                </div>
+
+                <i class="fa-solid fa-users"></i>
+
+            </div>
+
+            <div class="card">
+
+                <div>
+                    <h4>Orders</h4>
+                    <h2>456</h2>
+                </div>
+
+                <i class="fa-solid fa-cart-shopping"></i>
+
+            </div>
+
+            <div class="card">
+
+                <div>
+                    <h4>Growth</h4>
+                    <h2>+23%</h2>
+                </div>
+
+                <i class="fa-solid fa-chart-line"></i>
+
+            </div>
+
+        </section>
+
+        <section class="charts">
+
+            <div class="chart">
+                Sales Chart
+            </div>
+
+            <div class="chart">
+                Revenue Chart
+            </div>
+
+        </section>
+
+        <section class="table-section">
+
+            <table>
+
+                <thead>
+
+                <tr>
+                    <th>ID</th>
+                    <th>Client</th>
+                    <th>Produit</th>
+                    <th>Status</th>
+                    <th>Total</th>
+                </tr>
+
+                </thead>
+
+                <tbody>
+
+                <tr>
+                    <td>#1021</td>
+                    <td>Jean Martin</td>
+                    <td>Ordinateur</td>
+                    <td>Livré</td>
+                    <td>$1200</td>
+                </tr>
+
+                <tr>
+                    <td>#1022</td>
+                    <td>Sophie</td>
+                    <td>Smartphone</td>
+                    <td>En cours</td>
+                    <td>$890</td>
+                </tr>
+
+                <tr>
+                    <td>#1023</td>
+                    <td>Robert</td>
+                    <td>Casque</td>
+                    <td>Livré</td>
+                    <td>$120</td>
+                </tr>
+
+                <tr>
+                    <td>#1024</td>
+                    <td>Paul</td>
+                    <td>Tablette</td>
+                    <td>Annulé</td>
+                    <td>$450</td>
+                </tr>
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        © 2026 Dashboard Admin - Akieni Academy
+
+    </footer>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
